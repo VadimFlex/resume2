@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #eef4ff;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #04194e;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.content-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 2px solid #dbeafe;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.4s;
+
+}
+
+.content-section:hover {
+    transform: translateY(-5px);
+}
+
+.content-section h2 {
+    color: #04194e;
+    margin-bottom: 15px;
+}
+
+img {
+    border-radius: 15px;
+    border: 3px solid #365df6;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+.goal-card {
+    background-color: #fff7d6;
+    border-left: 6px solid orange;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.project-card {
+    background-color: #f5faff;
+    margin-top: 20px;
+    padding: 20px;
+    border: 2px solid #93c5fd;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.job-card {
+    background-color: #ecfdf5;
+    padding: 20px;
+    border: 2px solid #10b981;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.job-card:hover {
+    transform: translateX(10px);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #04194e;
+    color: white;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ccc;
+}
+
+tr:hover {
+    background-color: #dbeafe;
+}
+
+p {
+    color: #444;
+}
+
+strong {
+    color: #dc2626;
+}
+
+em {
+    color: #7c3aed;
+    font-style: italic;
+}
+
+u {
+    color: #7c3aed;
+}
+
+ul li,
+ol li {
+    color: #065f46;
+    margin-left: 25px;
+}
+
+video {
+    margin-top: 15px;
+    border-radius: 15px;
+    border: 3px solid #04194e;
+    width: 100%;
+    max-width: 600px;
+}
+
+footer {
+    background-color: #04194e;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #60a5fa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+footer h2,
+footer p,
+footer strong {
+    color: white;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+nav > ul > li {
+    font-size: 18px;
+}
+
+h3 + p {
+    font-weight: 500;
+}
+
+h2 ~ article {
+    margin-top: 15px;
+}
